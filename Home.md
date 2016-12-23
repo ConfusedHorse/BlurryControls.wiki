@@ -44,11 +44,41 @@ WPF:
 ```
 Note: When applying a custom brush to the Background property, the Strength will be applied to it. The default value of Strength is 0.75
 
+### code example for additional MenuBar items
+
+WPF:
+```
+<windows:BlurryWindow.AdditionalMenuBarButtons>
+    <internals:ButtonCollection>
+        <Button x:Name="ExampleButton1"
+                Click="ExampleButton_OnClick">
+            <Button.Content>
+                <Image Source="../Resources/ExampleImage.jpeg"/>
+            </Button.Content>
+        </Button>
+        <Button x:Name="ExampleButton2"
+                Click="ExampleButton_OnClick"
+                Foreground="White"
+                Content="ClickMe"/>
+    </internals:ButtonCollection>
+</windows:BlurryWindow.AdditionalMenuBarButtons>
+```
+Note: a style fitting the existing buttons will be applied automagically
+
+C#:
+```
+private void Test_OnClick(object sender, RoutedEventArgs e)
+{
+    BlurryMessageBox.Show("Hello there!");
+}
+```
+
 ### Additional parameters:
 - IsResizable
 - IsMenuBarVisible
 - Strength
 - CloseOnIconDoubleClick
+- AdditionalMenuBarButtons
 
 ## BlurryTray
 
