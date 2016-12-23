@@ -49,7 +49,7 @@ Note: When applying a custom brush to the Background property, the Strength will
 - IsResizable
 - IsMenuBarVisible
 - Strength
-- CloseOnIconDoubleClic#k
+- CloseOnIconDoubleClick
 
 ## BlurryTray
 
@@ -60,7 +60,7 @@ C#:
 var tray = new InvokedTrayWindow();
 tray.Show();
 ```
-Note: You can also use `tray.ShowDialog` to block interaction with the calling instance as long as the BlurryControl is activated.
+Note: You can also use `tray.ShowDialog` to block interaction with the calling instance as long as the BlurryControl is activated
 
 WPF:
 ```
@@ -82,7 +82,7 @@ WPF:
 - DeactivatesOnLostFocus
 - Duration
 - ActivationDuration
-- DeactivationDuratio#n
+- DeactivationDuration
 
 ## BlurryDialogWindow
 can only be in invoked by BlurryMessageBox
