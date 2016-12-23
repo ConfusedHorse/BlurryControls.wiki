@@ -30,6 +30,7 @@ blurryWindow .Show();
 //alternatively blurryWindow.ShowDialog() to block calling instance
 ```
 Note: The usual method to invoke is `StartupUri="BlurryExampleWindow.xaml"` in your App.xaml.cs
+
 WPF:
 ```
 <windows:BlurryWindow x:Class="SuperCoolExampleNamespace.BlurryExampleWindow"
@@ -60,6 +61,7 @@ var tray = new InvokedTrayWindow();
 tray.Show();
 ```
 Note: You can also use `tray.ShowDialog` to block interaction with the calling instance as long as the BlurryControl is activated.
+
 WPF:
 ```
 <windows:BlurryTray x:Class="SuperCoolExampleNamespace.BlurryExampleTray"
