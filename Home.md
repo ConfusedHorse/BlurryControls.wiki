@@ -169,3 +169,18 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically
 
 ### Additional parameters:
 - BlurRadius
+
+## Global styling
+
+### Themes.xaml
+
+Note: For global style override you may add the following line to your local resources.
+It contains visual variation of the following controls:
+- ToolTip
+- ContextMenu
+which are implicitly used by the BlurryWindow itself
+
+WPF:
+```
+<ResourceDictionary Source="pack://application:,,,/BlurryControls;component/Resources/Themes/Themes.xaml"/>
+```
