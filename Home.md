@@ -18,7 +18,6 @@ In the solution you will find a project called BlurryWindowInvoker. It provides 
 inherits System.Windows.Window
 
 ### Missing functionality:
-- full screen mode
 - resize when TaskBar is not oriented bottom with a multi-monitor setup (works on primary monitor, or aero snap)
 
 ### code example for common usage:
