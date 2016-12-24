@@ -2,7 +2,10 @@ Welcome to the BlurryControls wiki!
 
 The BlurryControls library is meant to give your application a blurry look as it is known from the _AeroGlass_ design.
 
-# BlurryControls.dll provides the following functionality
+# BlurryControls.dll 
+Get it on NuGet! `PM> Install-Package BlurryControls`
+
+#### It provides the following functionality:
 
 1. _BlurryWindow_: you can inherit from BlurryWindow to create a blurry window
 2. _BlurryTray_: you can inherit from BlurryTray to create a control which appears (by default) in the bottom right corner of your workspace, it is a convinient way to implement a control invoked by a tray icon (comes with an animation)
@@ -20,7 +23,7 @@ inherits System.Windows.Window
 ### Missing functionality:
 - resize when TaskBar is **not** oriented at the bottom of the screen with a multi-monitor setup (works great on primary monitor, or aero snap though)
 
-### code example for common usage:
+### Code example for common usage:
 
 C#:
 ```
@@ -44,7 +47,7 @@ WPF:
 ```
 Note: When applying a custom brush to the Background property, the Strength will be applied to it. The default value of Strength is 0.75
 
-### code example for additional MenuBar items
+### Code example for additional MenuBar items
 
 WPF:
 ```
@@ -82,7 +85,7 @@ private void Test_OnClick(object sender, RoutedEventArgs e)
 
 ## BlurryTray
 
-### code example for common usage:
+### Code example for common usage:
 
 C#:
 ```
@@ -116,7 +119,7 @@ WPF:
 ## BlurryDialogWindow
 can only be in invoked by BlurryMessageBox
 
-### code example for common usage:
+### Code example for common usage:
 
 C#:
 ```
@@ -157,7 +160,7 @@ Show(Window owner, string messageBoxText, string caption, BlurryDialogButton but
 ## BlurryImage
 inherits System.Windows.Controls.Image
 
-### code example for common usage:
+### Code example for common usage:
 
 WPF:
 ```
