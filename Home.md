@@ -47,7 +47,7 @@ WPF:
 ```
 Note: When applying a custom brush to the Background property, the Strength will be applied to it. The default value of Strength is 0.75
 
-### Code example for additional MenuBar items
+### Code example for additional MenuBar items:
 
 WPF:
 ```
