@@ -175,15 +175,28 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically
 
 ## Global styling
 
-### Themes.xaml
+### BlurryResources.xaml
 
 Note: For global style override you may add the following line to your local resources.
 It contains visual variation of the following controls:
 - ToolTip
 - ContextMenu
+- TabControl
 which are implicitly used by the BlurryWindow itself
 
 WPF:
 ```
-<ResourceDictionary Source="pack://application:,,,/BlurryControls;component/Resources/Themes/Themes.xaml"/>
+<ResourceDictionary Source="pack://application:,,,/BlurryControls;component/Resources/BlurryResources.xaml"/>
 ```
+
+### Converter
+
+Example of binding a strongly highlighted TextBlock content:
+```
+<TextBlock Text="Exampletext"
+           Foreground="{Binding Path=.Background, RelativeSource={RelativeSource Mode=FindAncestor, 
+                                                  AncestorType={x:Type windows:BlurryWindow}}, 
+                                Converter={StaticResource InvertColorConverter}, ConverterParameter=1d}" />
+```
+
+Note: you can also use static presets from the ColorHelper which also provides all crucial transformations
