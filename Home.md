@@ -28,12 +28,12 @@ inherits System.Windows.Window
 C#:
 ```
 var blurryWindow = new BlurryWindow();
-blurryWindow .Show();
+blurryWindow.Show();
 //alternatively blurryWindow.ShowDialog() to block calling instance
 ```
 Note: The usual method to invoke is `StartupUri="BlurryExampleWindow.xaml"` in your App.xaml.cs
 
-WPF:
+XAML:
 ```
 <windows:BlurryWindow x:Class="SuperCoolExampleNamespace.BlurryExampleWindow"
                       xmlns:windows="clr-namespace:BlurryControls.Windows;assembly=BlurryControls"
@@ -49,7 +49,7 @@ Note: When applying a custom brush to the Background property, the Strength will
 
 ### Code example for additional MenuBar items:
 
-WPF:
+XAML:
 ```
 <windows:BlurryWindow.AdditionalMenuBarButtons>
     <internals:ButtonCollection>
@@ -94,7 +94,7 @@ tray.Show();
 ```
 Note: You can also use `tray.ShowDialog` to block interaction with the calling instance as long as the BlurryControl is activated
 
-WPF:
+XAML:
 ```
 <windows:BlurryTray x:Class="SuperCoolExampleNamespace.BlurryExampleTray"
                       xmlns:windows="clr-namespace:BlurryControls.Windows;assembly=BlurryControls"
@@ -162,7 +162,7 @@ inherits System.Windows.Controls.Image
 
 ### Code example for common usage:
 
-WPF:
+XAML:
 ```
 <windows:BlurryImage x:Name="BlurryExampleImage" 
                      Source="../Resources/ExampleImage.jpeg"
@@ -184,7 +184,7 @@ It contains visual variation of the following controls:
 - TabControl
 which are implicitly used by the BlurryWindow itself
 
-WPF:
+XAML:
 ```
 <ResourceDictionary Source="pack://application:,,,/BlurryControls;component/Resources/BlurryResources.xaml"/>
 ```
