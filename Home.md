@@ -184,6 +184,7 @@ It contains visual variation of the following controls:
 - ToolTip
 - ContextMenu
 - TabControl
+
 which are implicitly used by the BlurryWindow itself
 
 XAML:
