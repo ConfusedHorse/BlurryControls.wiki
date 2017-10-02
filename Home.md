@@ -14,11 +14,13 @@ Get it on NuGet! `PM> Install-Package BlurryControls`
 
 # There is an example solution! :)
 
+![](https://i.imgur.com/JAbOCeK.jpg)
+
 In the solution you will find a project called BlurryWindowInvoker. It provides a short presentation of what the BlurryControls.dll can do.
 
 ## How to use the controls
 ### BlurryWindow
-inherits System.Windows.Window
+inherits from System.Windows.Window
 
 ### Missing functionality:
 - resize when TaskBar is **not** oriented at the bottom of the screen with a multi-monitor setup (works great on primary monitor, or aero snap though)
