@@ -84,6 +84,7 @@ private void Test_OnClick(object sender, RoutedEventArgs e)
 - Strength
 - CloseOnIconDoubleClick
 - AdditionalMenuBarButtons
+- HorizontalTitleAlignment
 
 ## BlurryTray
 
@@ -180,16 +181,14 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically
 ### BlurryResources.xaml
 
 Note: For global style override you may add the following line to your local resources.
-It contains visual variation of the following controls:
-- ToolTip
-- ContextMenu
-- TabControl
 
-which are implicitly used by the BlurryWindow itself
+which are used by the BlurryWindow itself
 
 XAML:
 ```
-<ResourceDictionary Source="pack://application:,,,/BlurryControls;component/Resources/BlurryResources.xaml"/>
+<Application.Resources>
+    <ResourceDictionary Source="pack://application:,,,/BlurryControls;component/Themes/Generic.xaml" />
+</Application.Resources>
 ```
 
 ### Converter
