@@ -160,6 +160,13 @@ Show(Window owner, string messageBoxText, string caption, double strength = 0.5)
 Show(string messageBoxText, string caption, BlurryDialogButton button, BlurryDialogIcon icon, double strength = 0.5);
 Show(Window owner, string messageBoxText, string caption, BlurryDialogButton button, double strength = 0.5);
 Show(Window owner, string messageBoxText, string caption, BlurryDialogButton button, BlurryDialogIcon icon, double strength = 0.5);
+
+Show(string caption, FrameworkElement content, double strength = 0.5)
+Show(string caption, FrameworkElement content, BlurryDialogButton button, double strength = 0.5)
+Show(string caption, FrameworkElement content, ButtonCollection customDialogButtons, double strength = 0.5)
+Show(Window owner, string caption, FrameworkElement content, double strength = 0.5)
+Show(Window owner, string caption, FrameworkElement content, BlurryDialogButton button, double strength = 0.5)
+Show(Window owner, string caption, FrameworkElement content, ButtonCollection customDialogButtons, double strength = 0.5)
 ```
 
 ## BlurryImage
