@@ -1,6 +1,7 @@
 Welcome to the BlurryControls wiki!
 
 The BlurryControls library is meant to give your application a blurry look as it is known from the _AeroGlass_ design.
+Please consider that this library runs on Windows 10 only!
 
 # BlurryControls.dll 
 Get it on NuGet! `PM> Install-Package BlurryControls`
@@ -10,13 +11,14 @@ Get it on NuGet! `PM> Install-Package BlurryControls`
 1. _BlurryWindow_: you can inherit from BlurryWindow to create a blurry window
 2. _BlurryTray_: you can inherit from BlurryTray to create a control which appears (by default) in the bottom right corner of your workspace, it is a convinient way to implement a control invoked by a tray icon (comes with an animation)
 3. _BlurryDialogWindow_: this one can only be in invoked by BlurryMessageBox which provides functionality similar to the conventional MessageBox provided by Microsoft
-3. _BlurryImage_: a conventional WPF Image with additional functionality to blur it dynamically
+4. _BlurryImage_: a conventional WPF Image with additional functionality to blur it dynamically
+5. a small preset of style suggestions
 
-# There is an example solution! :)
+# Have a look at the sample application
 
-![](https://i.imgur.com/JAbOCeK.jpg)
+![](https://i.imgur.com/GxXtTsh.jpg)
 
-In the solution you will find a project called BlurryWindowInvoker. It provides a short presentation of what the BlurryControls.dll can do.
+The solution provides a small impression of what you can do with this library.
 
 ## How to use the controls
 ### BlurryWindow
@@ -120,7 +122,7 @@ XAML:
 - DeactivationDuration
 
 ## BlurryDialogWindow
-can only be in invoked by BlurryMessageBox
+(is private and can only be invoked by the static class BlurryMessageBox)
 
 ### Code example for common usage:
 
@@ -171,7 +173,7 @@ XAML:
                      Source="../Resources/ExampleImage.jpeg"
                      BlurRadius="50"/>
 ```
-Note: The BlurRadius property is bindable and can be adjusted dynamically
+Note: The BlurRadius property is bindable and can be adjusted dynamically.
 
 ### Additional parameters:
 - BlurRadius
@@ -180,9 +182,7 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically
 
 ### BlurryResources.xaml
 
-Note: For global style override you may add the following line to your local resources.
-
-which are used by the BlurryWindow itself
+Note: For global style overrides you can add the following line to your local resources. It provides a small preset of style suggestions, as it can be seen in the sample application.
 
 XAML:
 ```
@@ -201,4 +201,4 @@ Example of binding a strongly highlighted TextBlock content:
                                 Converter={StaticResource InvertColorConverter}, ConverterParameter=1d}" />
 ```
 
-Note: you can also use static presets from the ColorHelper which also provides all crucial transformations
+Note: You may probably just make use of the static presets provided by the ColorHelper class which provides all crucial transformations, e.g. _SystemWindowGlassColorBrush_ or _InvertedTransparentSystemWindowGlassColorBrush_.
