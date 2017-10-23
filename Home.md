@@ -24,9 +24,6 @@ The solution provides a small impression of what you can do with this library.
 ### BlurryWindow
 inherits from System.Windows.Window
 
-### Missing functionality:
-- resize when TaskBar is **not** oriented at the bottom of the screen with a multi-monitor setup (works great on primary monitor, or aero snap though)
-
 ### Code example for common usage:
 
 C#:
