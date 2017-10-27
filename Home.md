@@ -18,7 +18,7 @@ Get it on NuGet! `PM> Install-Package BlurryControls`
 
 ![](https://i.imgur.com/GxXtTsh.jpg)
 
-The solution provides a small impression of what you can do with this library.
+The solution provides an impression of what you can do with this library.
 
 ## How to use the controls
 ### BlurryWindow
@@ -149,6 +149,7 @@ switch (result)
 
 ### Additional overloads:
 ```
+// conventional dialogs
 Show(string messageBoxText, double strength = 0.5);
 Show(string messageBoxText, string caption, double strength = 0.5);
 Show(Window owner, string messageBoxText, double strength = 0.5);
@@ -158,6 +159,7 @@ Show(string messageBoxText, string caption, BlurryDialogButton button, BlurryDia
 Show(Window owner, string messageBoxText, string caption, BlurryDialogButton button, double strength = 0.5);
 Show(Window owner, string messageBoxText, string caption, BlurryDialogButton button, BlurryDialogIcon icon, double strength = 0.5);
 
+// custom dialogs
 Show(string caption, FrameworkElement content, double strength = 0.5)
 Show(string caption, FrameworkElement content, BlurryDialogButton button, double strength = 0.5)
 Show(string caption, FrameworkElement content, ButtonCollection customDialogButtons, double strength = 0.5)
