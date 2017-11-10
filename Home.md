@@ -32,8 +32,9 @@ C#:
 var blurryWindow = new BlurryWindow();
 blurryWindow.Show();
 //alternatively blurryWindow.ShowDialog() to block calling instance
+//for dialog like bahaviour have a look at BlurryDialogWindow below
 ```
-Note: The usual method to invoke is `StartupUri="BlurryExampleWindow.xaml"` in your App.xaml.cs
+Note: The usual way to invoke is `StartupUri="BlurryExampleWindow.xaml"` in your App.xaml
 
 XAML:
 ```
