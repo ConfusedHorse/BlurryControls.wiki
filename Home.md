@@ -27,17 +27,14 @@ inherits from System.Windows.Window
 
 ### Code example for common usage:
 
-C#:
-```
+```C#
 var blurryWindow = new BlurryWindow();
 blurryWindow.Show();
-//alternatively blurryWindow.ShowDialog() to block calling instance
-//for dialog like bahaviour have a look at BlurryDialogWindow below
 ```
-Note: The usual way to invoke is `StartupUri="BlurryExampleWindow.xaml"` in your App.xaml
+Note: For dialog like bahaviour have a look at the BlurryDialogWindow below or invoke `blurryWindow.ShowDialog()`.
+The usual way to invoke is `StartupUri="BlurryExampleWindow.xaml"` in your App.xaml
 
-XAML:
-```
+```XAML
 <windows:BlurryWindow x:Class="SuperCoolExampleNamespace.BlurryExampleWindow"
                       xmlns:windows="clr-namespace:BlurryControls.Windows;assembly=BlurryControls"
                       xmlns:control="clr-namespace:SuperCoolExampleNamespace"
@@ -52,8 +49,7 @@ Note: When applying a custom brush to the Background property, the Strength will
 
 ### Code example for additional MenuBar items:
 
-XAML:
-```
+```XAML
 <windows:BlurryWindow.AdditionalMenuBarButtons>
     <internals:ButtonCollection>
         <Button x:Name="ExampleButton1"
@@ -71,8 +67,7 @@ XAML:
 ```
 Note: a style fitting the existing buttons will be applied automagically
 
-C#:
-```
+```C#
 private void Test_OnClick(object sender, RoutedEventArgs e)
 {
     BlurryMessageBox.Show("Hello there!");
@@ -91,15 +86,13 @@ private void Test_OnClick(object sender, RoutedEventArgs e)
 
 ### Code example for common usage:
 
-C#:
-```
+```C#
 var tray = new InvokedTrayWindow();
 tray.Show();
 ```
 Note: You can also use `tray.ShowDialog` to block interaction with the calling instance as long as the BlurryControl is activated
 
-XAML:
-```
+```XAML
 <windows:BlurryTray x:Class="SuperCoolExampleNamespace.BlurryExampleTray"
                       xmlns:windows="clr-namespace:BlurryControls.Windows;assembly=BlurryControls"
                       xmlns:control="clr-namespace:SuperCoolExampleNamespace"
@@ -125,8 +118,7 @@ XAML:
 
 ### Code example for common usage:
 
-C#:
-```
+```C#
 var mainWindow = Application.Current.MainWindow;
 var messageHeaderText = "ExampleDialog";
 var messageContentText = $"This is a dialog owned by {mainWindow.Title}";
@@ -150,7 +142,7 @@ switch (result)
 ```
 
 ### Additional overloads:
-```
+```C#
 // conventional dialogs
 Show(string messageBoxText, double strength = 0.5);
 Show(string messageBoxText, string caption, double strength = 0.5);
@@ -175,8 +167,7 @@ inherits System.Windows.Controls.Image
 
 ### Code example for common usage:
 
-XAML:
-```
+```XAML
 <windows:BlurryImage x:Name="BlurryExampleImage" 
                      Source="../Resources/ExampleImage.jpeg"
                      BlurRadius="50"/>
@@ -193,7 +184,7 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically.
 Note: For global style overrides you can add the following line to your local resources. It provides a small preset of style suggestions, as it can be seen in the sample application.
 
 XAML:
-```
+```XAML
 <Application.Resources>
     <ResourceDictionary Source="pack://application:,,,/BlurryControls;component/Themes/Generic.xaml" />
 </Application.Resources>
@@ -202,7 +193,7 @@ XAML:
 ### Converter
 
 Example of binding a strongly highlighted TextBlock content:
-```
+```XAML
 <TextBlock Text="Exampletext"
            Foreground="{Binding Path=.Background, RelativeSource={RelativeSource Mode=FindAncestor, 
                                                   AncestorType={x:Type windows:BlurryWindow}}, 
