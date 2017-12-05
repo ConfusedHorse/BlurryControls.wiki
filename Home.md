@@ -162,6 +162,11 @@ Show(Window owner, string caption, FrameworkElement content, BlurryDialogButton 
 Show(Window owner, string caption, FrameworkElement content, ButtonCollection customDialogButtons, double strength = 0.5)
 ```
 
+## BlurBehindDialogWindow
+(is private and can only be invoked by the static class BlurBehindMessageBox)
+
+This is a modified version of the BlurryDialogWindow. It implements the same overloads and functionality, but blurs it's owners content when loaded and restores previous appearance when closed. Can be used when your dialog is really important.
+
 ## BlurryImage
 inherits System.Windows.Controls.Image
 
