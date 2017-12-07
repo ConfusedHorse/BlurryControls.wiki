@@ -182,6 +182,34 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically.
 ### Additional parameters:
 - BlurRadius
 
+## BlurryUserControl
+inherits System.Windows.Controls.UserControl
+
+### Code example for common usage:
+
+```XAML
+<Grid x:Name="BlurContainer">
+    <!-- this is your underlying content -->
+    <!-- here you can define a picture or any complex controls -->
+</Grid>
+
+<!--the BlurryUserControl must not be child of the defined BlurContainer!-->
+<controls:BlurryUserControl VerticalAlignment="Top" 
+                            HorizontalAlignment="Stretch"
+                            Height="50"
+                            Background="#54FFFFFF"
+                            BlurContainer="{Binding ElementName=BlurContainer}"
+                            BlurRadius="25">
+    <!-- this is your overlying content -->
+</controls:BlurryUserControl>
+```
+Note: The BlurRadius property is bindable and can be adjusted dynamically. Have a look at the sample application for an example of the intended usage.
+
+### Additional parameters:
+- BlurContainer
+- BlurRadius
+- RenderingBias
+
 ## Global styling
 
 ### BlurryResources.xaml
