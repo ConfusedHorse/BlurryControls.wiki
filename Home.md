@@ -210,6 +210,8 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically. Have 
 - BlurRadius
 - RenderingBias
 
+Note: A BlurRadius above 10 can cause a visible effect near borders.
+
 ## Global styling
 
 ### BlurryResources.xaml
