@@ -43,7 +43,7 @@ The usual way to invoke is `StartupUri="BlurryExampleWindow.xaml"` in your App.x
         <!-- content goes here -->
     
     </Grid>
-</windows.BlurryWindow>
+</controls.BlurryWindow>
 ```
 Note: When applying a custom brush to the Background property, the Strength will be applied to it. The default value of Strength is 0.75
 
