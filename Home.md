@@ -35,10 +35,10 @@ Note: For dialog like bahaviour have a look at the BlurryDialogWindow below or i
 The usual way to invoke is `StartupUri="BlurryExampleWindow.xaml"` in your App.xaml
 
 ```XAML
-<windows:BlurryWindow x:Class="SuperCoolExampleNamespace.BlurryExampleWindow"
-                      xmlns:windows="clr-namespace:BlurryControls.Windows;assembly=BlurryControls"
-                      xmlns:control="clr-namespace:SuperCoolExampleNamespace"
-                      Strength="0.75">
+<controls:BlurryWindow x:Class="SuperCoolExampleNamespace.BlurryExampleWindow"
+                       xmlns:controls="clr-namespace:BlurryControls.Controls;assembly=BlurryControls"
+                       xmlns:control="clr-namespace:SuperCoolExampleNamespace"
+                       Strength="0.75">
     <Grid x:Name="SuperCoolExampleContent">
         <!-- content goes here -->
     
@@ -50,7 +50,7 @@ Note: When applying a custom brush to the Background property, the Strength will
 ### Code example for additional MenuBar items:
 
 ```XAML
-<windows:BlurryWindow.AdditionalMenuBarButtons>
+<controls:BlurryWindow.AdditionalMenuBarButtons>
     <internals:ButtonCollection>
         <Button x:Name="ExampleButton1"
                 Click="ExampleButton_OnClick">
@@ -63,7 +63,7 @@ Note: When applying a custom brush to the Background property, the Strength will
                 Foreground="White"
                 Content="ClickMe"/>
     </internals:ButtonCollection>
-</windows:BlurryWindow.AdditionalMenuBarButtons>
+</controls:BlurryWindow.AdditionalMenuBarButtons>
 ```
 Note: a style fitting the existing buttons will be applied automagically
 
@@ -93,17 +93,17 @@ tray.Show();
 Note: You can also use `tray.ShowDialog` to block interaction with the calling instance as long as the BlurryControl is activated
 
 ```XAML
-<windows:BlurryTray x:Class="SuperCoolExampleNamespace.BlurryExampleTray"
-                      xmlns:windows="clr-namespace:BlurryControls.Windows;assembly=BlurryControls"
-                      xmlns:control="clr-namespace:SuperCoolExampleNamespace"
-                      Strength="0.75"
-                      Duration="5"
-                      DeactivationDuration="500">
+<controls:BlurryTray x:Class="SuperCoolExampleNamespace.BlurryExampleTray"
+                    xmlns:controls="clr-namespace:BlurryControls.Controls;assembly=BlurryControls"
+                    xmlns:control="clr-namespace:SuperCoolExampleNamespace"
+                    Strength="0.75"
+                    Duration="5"
+                    DeactivationDuration="500">
     <Grid x:Name="SuperCoolExampleContent">
         <!-- content goes here -->
     
     </Grid>
-</windows.BlurryTray>
+</controls.BlurryTray>
 ```
 
 ### AdditionalParameters:
