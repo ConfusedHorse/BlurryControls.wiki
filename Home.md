@@ -12,8 +12,9 @@ Get it on NuGet! `PM> Install-Package BlurryControls`
 1. _BlurryWindow_: you can inherit from BlurryWindow to create a blurry window
 2. _BlurryTray_: you can inherit from BlurryTray to create a control which appears (by default) in the bottom right corner of your workspace, it is a convinient way to implement a control invoked by a tray icon (comes with an animation)
 3. _BlurryDialogWindow_: this one can only be in invoked by BlurryMessageBox which provides functionality similar to the conventional MessageBox provided by Microsoft
-4. _BlurryImage_: a conventional WPF Image with additional functionality to blur it dynamically
-5. a small preset of style suggestions
+4. _BlurBehindDialogWindow_: this one can only be in invoked by BlurBehindMessageBox, it blurs it's owners content when loaded and restores previous appearance when closed
+5. _BlurryImage_: a conventional WPF Image with additional functionality to blur it dynamically
+6. _BlurryUserControl_: creates a UserControl which blurs the content beneath
 
 # Have a look at the sample application
 
