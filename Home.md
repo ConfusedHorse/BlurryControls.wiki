@@ -216,6 +216,20 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically. Have 
 
 Note: A BlurRadius above 10 can cause a visible effect near borders.
 
+
+## BlurryImage
+inherits System.Windows.Controls.Image
+
+### Code example for common usage:
+
+```XAML
+<controls:BlurryColorPicker ColorChanged="BlurryColorPicker_OnColorChanged"/>
+```
+Note: The Color property is bindable
+
+### Additional parameters:
+- Delay
+
 ## Global styling
 
 ### BlurryResources.xaml
