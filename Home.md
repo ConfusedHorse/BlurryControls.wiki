@@ -15,10 +15,11 @@ Get it on NuGet! `PM> Install-Package BlurryControls`
 4. _BlurBehindDialogWindow_: this one can only be in invoked by BlurBehindMessageBox, it blurs it's owners content when loaded and restores previous appearance when closed
 5. _BlurryImage_: a conventional WPF Image with additional functionality to blur it dynamically
 6. _BlurryUserControl_: creates a UserControl which blurs the content beneath
+7. _BlurryColorPicker_: a simple color picker control
 
 # Have a look at the sample application
 
-![](https://i.imgur.com/GxXtTsh.jpg)
+![A screenshot of the example project](https://i.imgur.com/QksmG7Q.png)
 
 The solution provides an impression of what you can do with this library.
 
