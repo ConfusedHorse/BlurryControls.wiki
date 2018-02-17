@@ -2,7 +2,7 @@ Welcome to the BlurryControls wiki!
 
 The BlurryControls library is meant to give your application a blurry look as it it known from the Info Center or native Audio Controls. BlurryControls runs on Windows 10 only!
 
-Something like the appearance of the native calculator app is Microsoft's [Acrylic Design](https://docs.microsoft.com/de-de/windows/uwp/design/style/acrylic) and not possible in WPF. There's an example project showing how to achieve that effect in an UWP application.
+Something like the appearance of the native calculator app is Microsoft's [Acrylic Design](https://docs.microsoft.com/de-de/windows/uwp/design/style/acrylic) and not possible in WPF. There's an [example project](https://github.com/ConfusedHorse/AcrylicControls) showing how to achieve that effect in an UWP application.
 
 # BlurryControls.dll 
 Get it on NuGet! `PM> Install-Package BlurryControls`
