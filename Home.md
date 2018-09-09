@@ -203,7 +203,8 @@ inherits System.Windows.Controls.UserControl
                             Height="50"
                             Background="#54FFFFFF"
                             BlurContainer="{Binding ElementName=BlurContainer}"
-                            BlurRadius="25">
+                            BlurRadius="25"
+                            Magnification="0">
     <!-- this is your overlying content -->
 </controls:BlurryUserControl>
 ```
@@ -213,8 +214,9 @@ Note: The BlurRadius property is bindable and can be adjusted dynamically. Have 
 - BlurContainer
 - BlurRadius
 - RenderingBias
+- Magnification
 
-Note: A BlurRadius above 10 can cause a visible effect near borders.
+Note: A BlurRadius above 10 can cause a visible effect near borders, hence setting a magnification is recommended.
 
 
 ## BlurryImage
